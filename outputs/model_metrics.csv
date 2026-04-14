@@ -1,0 +1,8 @@
+Metric,Value,Description
+Mean Absolute Error (MAE),104.85 MW,Average prediction error
+Root Mean Square Error (RMSE),250.37 MW,Penalizes larger errors
+R² Score,0.9993,Variance explained by model
+Mean Absolute Percentage Error (MAPE),0.23%,Percentage error
+Training Samples,"27,898",Number of training samples
+Testing Samples,"6,975",Number of testing samples
+Total Features,16,Number of features used

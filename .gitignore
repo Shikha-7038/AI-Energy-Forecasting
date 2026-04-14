@@ -4,9 +4,6 @@ __pycache__/
 *$py.class
 *.so
 .Python
-env/
-venv/
-ENV/
 build/
 develop-eggs/
 dist/
@@ -23,10 +20,11 @@ wheels/
 .installed.cfg
 *.egg
 
-# Virtual Environment
+# Virtual Environment (ONLY ignore these)
 venv/
 ENV/
 env/
+.venv/
 
 # IDE
 .vscode/
@@ -34,33 +32,55 @@ env/
 *.swp
 *.swo
 *~
+.DS_Store
+Thumbs.db
 
 # Jupyter Notebook
-.ipynb_checkpoints
+.ipynb_checkpoints/
 *.ipynb
 
-# Data files
-data/raw/
-data/processed/
-*.csv
-*.xlsx
-!data/.gitkeep
+# ============================================
+# IMAGES FOLDER - WILL BE UPLOADED TO GITHUB
+# ============================================
+# DO NOT ignore images folder
+# images/          <- REMOVED - Folder will be uploaded
+# *.png            <- REMOVED - PNG files will be uploaded
+# *.jpg            <- REMOVED - JPG files will be uploaded
 
-# Models
+# ============================================
+# OUTPUTS FOLDER - WILL BE UPLOADED TO GITHUB
+# ============================================
+# DO NOT ignore outputs folder
+# outputs/         <- REMOVED - Folder will be uploaded
+
+# Keep important output files
+!outputs/sample_*.csv
+!outputs/model_metrics.csv
+!outputs/feature_importance.csv
+!outputs/project_report.txt
+!outputs/project_report.md
+
+# ============================================
+# DATA FILES - Keep folder but ignore large files
+# ============================================
+data/raw/*.csv
+data/processed/*.csv
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/raw/sample_*.csv
+
+# ============================================
+# MODELS - Keep folder but ignore large model files
+# ============================================
 models/*.pkl
 models/*.h5
 models/*.joblib
+!models/.gitkeep
 
-# Outputs
-outputs/
-images/
-*.png
-*.jpg
-*.pdf
-
-# Logs
+# ============================================
+# LOGS & ENVIRONMENT
+# ============================================
 *.log
 logs/
-
-# Environment variables
 .env
+.env.local
